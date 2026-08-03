@@ -12,7 +12,7 @@ dependencies:
   - audioread
   - pooch>=1.7
   - pytest
-  - asv=0.6.4
+  - asv>=0.6.4
   - soxr-python>=1.0.0
   - msgpack-python>=1.0.5
   - lazy_loader>=0.3
